@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-file-anomaly-detector"
+version = "1.0.0"
+description = "A command-line tool to find ERROR and CRITICAL tags in log files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Project Contributor"}]
+dependencies = []
+
+[project.scripts]
+log-anomaly-detector = "log_anomaly_detector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["log_anomaly_detector*"]
